@@ -123,7 +123,7 @@
   "competencia": "BYG.1.5",
   "codigo": "BYG.1.5.1",
   "texto": "Biodiversidad y medioambiente",
-  "descripcion": "Iniciarse en la relación basada en fundamentos científicos de la preservación de la biodiversidad , la conservación del medioambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida, reconociendo la riqueza de la biodiversidad en Andalucía."
+  "descripcion": "Iniciarse en la relación basada en fundamentos científicos de la preservación de la biodiversidad, la conservación del medioambiente, la protección de los seres vivos del entorno, el desarrollo sostenible y la calidad de vida, reconociendo la riqueza de la biodiversidad en Andalucía."
  },
  {
   "curso": "1º ESO",
@@ -1149,7 +1149,7 @@
   "competencia": "GEH.1.9",
   "codigo": "GEH.1.9.1",
   "texto": "Historia de España y Andalucía",
-  "descripcion": "Identificar e interpretar de forma guiada la conexión de España y Andalucía con los grandes procesos históricos (de la época antigua, valorando lo que han supuesto para su evolución y señalando las aportaciones de sus habitantes a lo largo de la historia."
+  "descripcion": "Identificar e interpretar de forma guiada la conexión de España y Andalucía con los grandes procesos históricos (de la época antigua), valorando lo que han supuesto para su evolución y señalando las aportaciones de sus habitantes a lo largo de la historia."
  },
  {
   "curso": "1º ESO",
@@ -1572,7 +1572,7 @@
   "competencia": "MAT.1.3",
   "codigo": "MAT.1.3.2",
   "texto": "Variantes de un problema",
-  "descripcion": "Plantear, en términos matemáticos, variantes de un problema dado, en contextos cercanos de la vida cotidiana, modificando algún de sus datos o alguna condición del problema, enriqueciendo así los conceptos matemáticos."
+  "descripcion": "Plantear, en términos matemáticos, variantes de un problema dado, en contextos cercanos de la vida cotidiana, modificando alguno de sus datos o alguna condición del problema, enriqueciendo así los conceptos matemáticos."
  },
  {
   "curso": "1º ESO",
@@ -1797,7 +1797,7 @@
   "competencia": "MUS.1.4",
   "codigo": "MUS.1.4.1",
   "texto": "Propuestas artístico-musicales",
-  "descripcion": "Desarrollar, de manera guiada, propuestas artísticos-musicales, tanto individuales como colaborativas, empleando la voz, el cuerpo, instrumentos musicales y dancísticos, así como herramientas tecnológicas."
+  "descripcion": "Desarrollar, de manera guiada, propuestas artístico-musicales, tanto individuales como colaborativas, empleando la voz, el cuerpo, instrumentos musicales y dancísticos, así como herramientas tecnológicas."
  },
  {
   "curso": "1º ESO",
@@ -2067,7 +2067,7 @@
   "competencia": "CYR.2.4",
   "codigo": "CYR.2.4.1",
   "texto": "Big Data y análisis de datos",
-  "descripcion": "Conocer las aplicaciones actuales del Big Data, así como la naturaleza de los distintos tipos de datos y metadatos Generados, siendo capaces de analizarlos, visualizarlos y compararlos, empleando a su vez un espíritu crítico y científico."
+  "descripcion": "Conocer las aplicaciones actuales del Big Data, así como la naturaleza de los distintos tipos de datos y metadatos generados, siendo capaces de analizarlos, visualizarlos y compararlos, empleando a su vez un espíritu crítico y científico."
  },
  {
   "curso": "2º ESO",
@@ -2625,7 +2625,7 @@
   "competencia": "VCE.2.3",
   "codigo": "VCE.2.3.3",
   "texto": "Estilos de vida sostenibles",
-  "descripcion": "Promover estilos de vida éticamente comprometidos con el logro de un desarrollo sostenible, contribuyendo por sí mismo y en su entorno a la prevención de los residuos, la gestión sostenible de los recursos, la movilidad segura, sostenible y saludable, el comercio justo, el consumo responsable, el cuidado del patrimonio natural de Andalucía, el respeto por la diversidad etnocultural, propia de la realizad andaluza, y el cuidado y protección de los animales."
+  "descripcion": "Promover estilos de vida éticamente comprometidos con el logro de un desarrollo sostenible, contribuyendo por sí mismo y en su entorno a la prevención de los residuos, la gestión sostenible de los recursos, la movilidad segura, sostenible y saludable, el comercio justo, el consumo responsable, el cuidado del patrimonio natural de Andalucía, el respeto por la diversidad etnocultural, propia de la realidad andaluza, y el cuidado y protección de los animales."
  },
  {
   "curso": "2º ESO",
@@ -3453,7 +3453,7 @@
   "competencia": "MAT.2.3",
   "codigo": "MAT.2.3.2",
   "texto": "Variantes de un problema",
-  "descripcion": "Plantear, en términos matemáticos, variantes de un problema dado, en contextos de la vida cotidiana, modificando algún de sus datos o alguna condición del problema, consolidando así los conceptos matemáticos."
+  "descripcion": "Plantear, en términos matemáticos, variantes de un problema dado, en contextos de la vida cotidiana, modificando alguno de sus datos o alguna condición del problema, consolidando así los conceptos matemáticos."
  },
  {
   "curso": "2º ESO",
@@ -7251,7 +7251,7 @@
   "competencia": "BYG.4.1",
   "codigo": "BYG.4.1.1",
   "texto": "Conceptos y procesos",
-  "descripcion": "Analizar conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
+  "descripcion": "Analizar conceptos y procesos biológicos y geológicos, interpretando información en diferentes formatos (modelos, gráficos, tablas, diagramas, fórmulas, esquemas, símbolos, páginas web, etc.), manteniendo una actitud crítica, obteniendo conclusiones y formando opiniones propias fundamentadas."
  },
  {
   "curso": "4º ESO",
@@ -9834,7 +9834,7 @@
   "competencia": "MAB.4.7",
   "codigo": "MAB.4.7.2",
   "texto": "Formas de representación",
-  "descripcion": "Seleccionar y entre diferentes herramientas, incluidas las digitales, y formas de representación pictórica, gráfica, verbal o simbólica, valorando su utilidad para compartir información."
+  "descripcion": "Seleccionar entre diferentes herramientas, incluidas las digitales, y formas de representación pictórica, gráfica, verbal o simbólica, valorando su utilidad para compartir información."
  },
  {
   "curso": "4º ESO",
@@ -12489,7 +12489,7 @@
   "competencia": "GRIE.1.2",
   "codigo": "GRIE.1.2.1",
   "texto": "Significado etimológico",
-  "descripcion": "Deducir el significado etimológico de un término de uso común e inferir el significado de términos de nueva aparición o procedentes de léxico especializado, aplicando, de manera guiada, estrategias de reconocimiento de etimos y formantes griegos atendiendo a los cambios fonéticos, morfológicos o semánticos que hayan tenido lugar."
+  "descripcion": "Deducir el significado etimológico de un término de uso común e inferir el significado de términos de nueva aparición o procedentes de léxico especializado, aplicando, de manera guiada, estrategias de reconocimiento de étimos y formantes griegos atendiendo a los cambios fonéticos, morfológicos o semánticos que hayan tenido lugar."
  },
  {
   "curso": "1º BACHILLERATO",
@@ -12858,7 +12858,7 @@
   "competencia": "LATI.1.1",
   "codigo": "LATI.1.1.4",
   "texto": "Revisión de traducciones",
-  "descripcion": "Revisar y subsanar de manera progresivamente autónoma las propias traducciones y la de los compañeros y las compañeras, realizando propuestas de mejora y argumentando los cambios con terminología especializada a partir de la reflexión lingüística."
+  "descripcion": "Revisar y subsanar de manera progresivamente autónoma las propias traducciones y las de los compañeros y las compañeras, realizando propuestas de mejora y argumentando los cambios con terminología especializada a partir de la reflexión lingüística."
  },
  {
   "curso": "1º BACHILLERATO",
@@ -13587,7 +13587,7 @@
   "competencia": "MATE.1.2",
   "codigo": "MATE.1.2.3",
   "texto": "Selección según el contexto",
-  "descripcion": "Seleccionar la solución más adecuada de un problema en función del contexto -de sostenibilidad, de consumo responsable, de equidad, etc-, usando el razonamiento y la argumentación."
+  "descripcion": "Seleccionar la solución más adecuada de un problema en función del contexto -de sostenibilidad, de consumo responsable, de equidad, etc.-, usando el razonamiento y la argumentación."
  },
  {
   "curso": "1º BACHILLERATO",
@@ -16125,7 +16125,7 @@
   "competencia": "DISE.2.6",
   "codigo": "DISE.2.6.1",
   "texto": "Proyectos de diseño",
-  "descripcion": "Realizar proyectos elementales de diseño gráfico, diseño industrial o diseño de espacios habitables, de manera individual y colectiva, aplicando soluciones creativas en la elaboración de un producto innovador, y teniendo en cuenta sus implicaciones sociales, económicas y y de transformación, así como los aspectos relacionados con la propiedad intelectual."
+  "descripcion": "Realizar proyectos elementales de diseño gráfico, diseño industrial o diseño de espacios habitables, de manera individual y colectiva, aplicando soluciones creativas en la elaboración de un producto innovador, y teniendo en cuenta sus implicaciones sociales, económicas y de transformación, así como los aspectos relacionados con la propiedad intelectual."
  },
  {
   "curso": "2º BACHILLERATO",
@@ -16521,7 +16521,7 @@
   "competencia": "EYDI.2.5",
   "codigo": "EYDI.2.5.4",
   "texto": "Análisis económico-financiero",
-  "descripcion": "Analizar y explicar la situación económicofinanciera, a partir de la información recogida tanto en el balance como en la cuenta de pérdidas y ganancias, describiendo las relaciones entre sus masas patrimoniales mediante el fondo de maniobra y ratios, evaluando sus rentabilidades económica y financiera e indicando las posibles soluciones a los desequilibrios encontrados."
+  "descripcion": "Analizar y explicar la situación económico-financiera, a partir de la información recogida tanto en el balance como en la cuenta de pérdidas y ganancias, describiendo las relaciones entre sus masas patrimoniales mediante el fondo de maniobra y ratios, evaluando sus rentabilidades económica y financiera e indicando las posibles soluciones a los desequilibrios encontrados."
  },
  {
   "curso": "2º BACHILLERATO",
@@ -18186,7 +18186,7 @@
   "competencia": "HART.2.6",
   "codigo": "HART.2.6.4",
   "texto": "Imagen de minorías en arte",
-  "descripcion": "Conocer y analizar críticamente la imagen que se ha dado de las minorías en la Historia del Arte, mediante el análisis comparativo de obras de distintas épocas y culturas en las que estén representados los grupos minoritarios (árabo-musulmán, judeo-sefardí o gitano)."
+  "descripcion": "Conocer y analizar críticamente la imagen que se ha dado de las minorías en la Historia del Arte, mediante el análisis comparativo de obras de distintas épocas y culturas en las que estén representados los grupos minoritarios (arabo-musulmán, judeo-sefardí o gitano)."
  },
  {
   "curso": "2º BACHILLERATO",
@@ -18330,7 +18330,7 @@
   "competencia": "LATI.2.1",
   "codigo": "LATI.2.1.3",
   "texto": "Revisión de traducciones",
-  "descripcion": "Revisar y subsanar las propias traducciones y la de los compañeros y las compañeras, realizando propuestas de mejora y argumentando los cambios con terminología especializada a partir de la reflexión lingüística."
+  "descripcion": "Revisar y subsanar las propias traducciones y las de los compañeros y las compañeras, realizando propuestas de mejora y argumentando los cambios con terminología especializada a partir de la reflexión lingüística."
  },
  {
   "curso": "2º BACHILLERATO",
@@ -20508,7 +20508,7 @@
   "competencia": "ACT.1.11",
   "codigo": "ACT.1.11.3",
   "texto": "Trabajo en equipo",
-  "descripcion": "Colaborar activamente y construir relaciones saludables en el trabajo en equipos heterogéneos, aportando valor, favoreciendo la inclusión, ejercitando la escucha activa, mostrando empatía por los demás, respetando diferentes opiniones, comunicándose de manera efectiva y empática, planificando e indagando con motivación y confianza en sus propias posibilidades, pensando de forma crítica y creativa y tomando decisiones y juicios informados, aportando valor al equipo.ç"
+  "descripcion": "Colaborar activamente y construir relaciones saludables en el trabajo en equipos heterogéneos, aportando valor, favoreciendo la inclusión, ejercitando la escucha activa, mostrando empatía por los demás, respetando diferentes opiniones, comunicándose de manera efectiva y empática, planificando e indagando con motivación y confianza en sus propias posibilidades, pensando de forma crítica y creativa y tomando decisiones y juicios informados, aportando valor al equipo."
  },
  {
   "curso": "1º DIVERSIFICACIÓN",
