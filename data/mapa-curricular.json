@@ -6208,5 +6208,122 @@
   "codigo": "EAR.6.4.3",
   "texto": "Presentación de proyectos",
   "descripcion": "Compartir los proyectos creativos, empleando diferentes estrategias comunicativas y a través de diversos medios, explicando el proceso y el resultado final obtenido, y respetando y valorando las experiencias propias y de los demás."
+ },
+ {
+  "curso": "6º Primaria",
+  "area": "Educación en Valores Cívicos y Éticos",
+  "areaRef": "VCE.6",
+  "competencia": "VCE.1",
+  "codigo": "VCE.6.1.1",
+  "texto": "Concepto de sí mismo",
+  "descripcion": "Construir un adecuado concepto de sí mismo o sí misma en relación con los demás y la naturaleza, organizando y generando, de forma segura y crítica, información analógica y digital acerca de los rasgos relativos a la identidad, diferencia y dignidad de las personas."
+ },
+ {
+  "curso": "6º Primaria",
+  "area": "Educación en Valores Cívicos y Éticos",
+  "areaRef": "VCE.6",
+  "competencia": "VCE.1",
+  "codigo": "VCE.6.1.2",
+  "texto": "Emociones y deseos",
+  "descripcion": "Identificar y expresar emociones, afectos y deseos, mostrando confianza en las propias capacidades al servicio de la consecución motivada de fines personales y colectivos."
+ },
+ {
+  "curso": "6º Primaria",
+  "area": "Educación en Valores Cívicos y Éticos",
+  "areaRef": "VCE.6",
+  "competencia": "VCE.1",
+  "codigo": "VCE.6.1.3",
+  "texto": "Autonomía moral",
+  "descripcion": "Generar una posición moral autónoma mediante el ejercicio de la deliberación racional, el uso de conceptos éticos y el diálogo respetuoso con otros, en torno a distintos valores y modos de vida, así como a problemas relacionados con el uso recomendable, seguro y crítico de las redes y medios de comunicación, las conductas adictivas, la prevención del abuso y el acoso escolar, y el respeto a la intimidad personal."
+ },
+ {
+  "curso": "6º Primaria",
+  "area": "Educación en Valores Cívicos y Éticos",
+  "areaRef": "VCE.6",
+  "competencia": "VCE.1",
+  "codigo": "VCE.6.1.4",
+  "texto": "Trabajo en equipo",
+  "descripcion": "Participar en los trabajos de equipo llevando a cabo propuestas personales y creativas para solucionar problemas."
+ },
+ {
+  "curso": "6º Primaria",
+  "area": "Educación en Valores Cívicos y Éticos",
+  "areaRef": "VCE.6",
+  "competencia": "VCE.2",
+  "codigo": "VCE.6.2.1",
+  "texto": "Convivencia democrática",
+  "descripcion": "Promover y demostrar un modo de convivencia democrática, justa, inclusiva, respetuosa y pacífica a partir de la investigación y comprensión de la naturaleza social y política del ser humano y mediante el uso crítico de los conceptos de ley, ética, civismo, democracia, justicia y paz."
+ },
+ {
+  "curso": "6º Primaria",
+  "area": "Educación en Valores Cívicos y Éticos",
+  "areaRef": "VCE.6",
+  "competencia": "VCE.2",
+  "codigo": "VCE.6.2.2",
+  "texto": "Derechos Humanos",
+  "descripcion": "Interactuar con otros adoptando, de forma motivada y autónoma, conductas cívicas y éticas orientadas por valores comunes, a partir del conocimiento de los Derechos Humanos y los principios constitucionales fundamentales, en relación con contextos y problemas concretos, así como por una consideración crítica y dialogada acerca de cómo debemos relacionarnos, en general, con los demás."
+ },
+ {
+  "curso": "6º Primaria",
+  "area": "Educación en Valores Cívicos y Éticos",
+  "areaRef": "VCE.6",
+  "competencia": "VCE.2",
+  "codigo": "VCE.6.2.3",
+  "texto": "Solidaridad y diversidad",
+  "descripcion": "Reflexionar y asumir un compromiso activo y crítico con valores relativos a la solidaridad, el respeto a las minorías y las identidades etnoculturales y de género, analizando desde un punto de vista ético cuestiones relacionadas con la desigualdad y la pobreza, el hecho multicultural, la diversidad humana y los fenómenos migratorios."
+ },
+ {
+  "curso": "6º Primaria",
+  "area": "Educación en Valores Cívicos y Éticos",
+  "areaRef": "VCE.6",
+  "competencia": "VCE.2",
+  "codigo": "VCE.6.2.4",
+  "texto": "Igualdad de género",
+  "descripcion": "Contribuir a generar una convivencia respetuosa, no sexista y comprometida con el logro de la igualdad y la corresponsabilidad efectivas y con la erradicación de la violencia de género, a partir del conocimiento y análisis crítico de la situación secular de desigualdad entre mujeres y hombres."
+ },
+ {
+  "curso": "6º Primaria",
+  "area": "Educación en Valores Cívicos y Éticos",
+  "areaRef": "VCE.6",
+  "competencia": "VCE.2",
+  "codigo": "VCE.6.2.5",
+  "texto": "Justicia y paz",
+  "descripcion": "Comprender y valorar principios de justicia, solidaridad, seguridad y paz, a la vez que el respeto a las libertades básicas, a partir del análisis y la ponderación de las políticas y acciones de ayuda y cooperación internacional, de defensa para la paz y de seguridad integral ciudadana, ejercidas por el Estado y sus instituciones, los organismos internacionales, las ONG y ONGD y la propia ciudadanía."
+ },
+ {
+  "curso": "6º Primaria",
+  "area": "Educación en Valores Cívicos y Éticos",
+  "areaRef": "VCE.6",
+  "competencia": "VCE.2",
+  "codigo": "VCE.6.2.6",
+  "texto": "Proyectos grupales",
+  "descripcion": "Ejecutar proyectos grupales escuchando de manera activa e interaccionando con empatía."
+ },
+ {
+  "curso": "6º Primaria",
+  "area": "Educación en Valores Cívicos y Éticos",
+  "areaRef": "VCE.6",
+  "competencia": "VCE.3",
+  "codigo": "VCE.6.3.1",
+  "texto": "Cambio climático y ODS",
+  "descripcion": "Evaluar diferentes alternativas con que frenar el cambio climático y lograr los Objetivos de Desarrollo Sostenible, identificando causas y problemas ecosociales y justificando argumentalmente, y de modo crítico, el deber ético de proteger y cuidar de la naturaleza."
+ },
+ {
+  "curso": "6º Primaria",
+  "area": "Educación en Valores Cívicos y Éticos",
+  "areaRef": "VCE.6",
+  "competencia": "VCE.3",
+  "codigo": "VCE.6.3.2",
+  "texto": "Compromiso ecosocial",
+  "descripcion": "Comprometerse activamente con valores, prácticas y actitudes afectivas consecuentes con el respeto, cuidado y protección de las personas, los animales y el planeta, a través de la participación en actividades que promuevan un consumo responsable y un uso sostenible del suelo, el aire, el agua, la energía, la movilidad segura, saludable y sostenible, y la prevención y gestión de residuos, reconociendo el papel de las personas, colectivos y entidades comprometidas con la protección del entorno."
+ },
+ {
+  "curso": "6º Primaria",
+  "area": "Educación en Valores Cívicos y Éticos",
+  "areaRef": "VCE.6",
+  "competencia": "VCE.4",
+  "codigo": "VCE.6.4.1",
+  "texto": "Gestión emocional",
+  "descripcion": "Gestionar equilibradamente pensamientos, sentimientos y emociones, y desarrollar una actitud de estima y cuidado de sí mismo o sí misma, de los demás y del entorno, identificando, analizando y expresando de manera asertiva las propias emociones y afectos, y reconociendo y valorando los de otras personas, en distintos contextos y en relación con actividades creativas y de reflexión individual o dialogada sobre cuestiones éticas y cívicas."
  }
 ]
