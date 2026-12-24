@@ -188,6 +188,7 @@
   .hero .acciones{display:flex; flex-wrap:wrap; align-items:center; gap:22px; margin-top:32px}
   .datos{display:flex; flex-wrap:wrap; gap:6px 18px; margin:34px 0 0; padding:16px 0 0; border-top:1px solid var(--regla); list-style:none; font-size:.9rem; color:var(--tenue)}
   .datos li{display:inline-flex; align-items:center; gap:8px}
+  .datos a{text-decoration:underline; text-underline-offset:3px}
   .datos i{width:14px; height:5px; border-radius:3px; display:inline-block}
   /* MAQUETA DE LA APP — todo en em: escala con su contenedor */
   .escena{container-type:inline-size; min-width:0; position:relative; margin:0 -28px 0 0}
@@ -448,7 +449,7 @@
         </div>
         <ul class="datos">
           <li><i class="c-v"></i>Gratis</li>
-          <li><i class="c-a"></i>Solo cuentas @g.educaand.es</li>
+          <li><i class="c-a"></i><span>Cuentas @g.educaand.es · <a href="#centros">¿Otro centro?</a></span></li>
           <li><i class="c-n"></i>Datos cifrados en tu Drive</li>
         </ul>
 
@@ -575,6 +576,23 @@
     </div>
   </section>
 
+  <section class="seccion" id="centros">
+    <div class="contenedor">
+      <div class="cabecera reveal">
+        <div>
+          <div class="etiqueta">Otros centros y comunidades</div>
+          <h2>¿No tienes cuenta @g.educaand.es?</h2>
+        </div>
+        <p>Tu centro puede tener su propia Evaluanda, gratis. La instala una persona una sola vez y el resto solo abre una dirección web.</p>
+      </div>
+      <ol class="indice reveal">
+        <li><span class="n">01</span><h3>Centros andaluces con cuentas propias</h3><p>Con los criterios de Andalucía ya puestos y envío a Séneca. <a href="https://github.com/maestroseb/evaluanda/blob/main/docs/centro-andaluz.md" target="_blank" rel="noopener noreferrer">Ver la guía</a></p></li>
+        <li><span class="n">02</span><h3>Otras comunidades</h3><p>El mismo cuaderno, añadiendo los criterios de tu comunidad. <a href="https://github.com/maestroseb/evaluanda/blob/main/docs/otras-comunidades.md" target="_blank" rel="noopener noreferrer">Ver la guía</a></p></li>
+        <li><span class="n">03</span><h3>Protección de datos</h3><p>Para equipos directivos: qué se guarda, dónde y qué decide el centro. <a href="https://github.com/maestroseb/evaluanda/blob/main/docs/proteccion-de-datos.md" target="_blank" rel="noopener noreferrer">Ver la guía</a></p></li>
+      </ol>
+    </div>
+  </section>
+
   <section class="seccion" id="preguntas">
     <div class="contenedor">
       <div class="cabecera reveal">
@@ -587,15 +605,15 @@
       <div class="faq reveal">
         <details>
           <summary>¿Cuánto cuesta?</summary>
-          <div class="resp"><p>Nada. Evaluanda es gratuita para el profesorado andaluz. Si te resulta útil, puedes apoyar el proyecto en Ko-fi, pero no es obligatorio.</p></div>
+          <div class="resp"><p>Nada. Evaluanda es gratuita para docentes y centros educativos. Si te resulta útil, puedes apoyar el proyecto en Ko-fi, pero no es obligatorio.</p></div>
         </details>
         <details>
           <summary>¿Quién puede usarla?</summary>
-          <div class="resp"><p>Cualquier docente con una cuenta corporativa <strong>@g.educaand.es</strong>. El acceso está restringido a ese dominio.</p></div>
+          <div class="resp"><p>Aquí, cualquier docente con una cuenta corporativa <strong>@g.educaand.es</strong>. Si tu centro usa otras cuentas o es de otra comunidad, <a href="#centros">puede instalar la suya</a>.</p></div>
         </details>
         <details>
           <summary>¿Tengo que instalar algo?</summary>
-          <div class="resp"><p>Para usarla, no: funciona desde el navegador del ordenador o del móvil, y si quieres puedes añadirla como app con su propio icono. Solo para enviar las notas a Séneca necesitas instalar una vez la extensión de Chrome <a href="https://chromewebstore.google.com/detail/coeokhclgpcgleiekbilnkdhoohkfpco" target="_blank" rel="noopener noreferrer">Evaluanda → Séneca</a>.</p></div>
+          <div class="resp"><p>Con tu cuenta @g.educaand.es, no: funciona desde el navegador del ordenador o del móvil, y si quieres puedes añadirla como app con su propio icono. Solo para enviar las notas a Séneca necesitas instalar una vez la extensión de Chrome <a href="https://chromewebstore.google.com/detail/coeokhclgpcgleiekbilnkdhoohkfpco" target="_blank" rel="noopener noreferrer">Evaluanda → Séneca</a>.</p></div>
         </details>
         <details>
           <summary>¿Por dónde empiezo?</summary>
@@ -641,6 +659,7 @@
       <nav aria-label="Pie">
         <a href="/guia-companeros.html">Guía de uso</a>
         <a href="/conectar-ia.html">Conectar con una IA</a>
+        <a href="#centros">Otros centros</a>
         <a href="https://ko-fi.com/M4M4186OE8" target="_blank" rel="noopener noreferrer">Ko-fi</a>
         <a href="https://x.com/maestro_seb" target="_blank" rel="noopener noreferrer">X</a>
       </nav>
